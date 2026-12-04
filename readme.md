@@ -60,6 +60,10 @@ docker compose up -d
 
 The image is also on Docker Hub as `wardy784/erugo`, with the same tags. If you already use that, you don't need to change anything, because every release goes to both.
 
+You can also deploy it on your own server with [Appdonia](https://appdonia.com):
+
+[![Deploy on Appdonia](https://appdonia.com/images/badges/deploy-on-appdonia.svg)](https://appdonia.com/self-host/erugo)
+
 ## Screenshots
 
 ![Upload Interface](.github/images/screenshots/main-screen-with-files.png)
